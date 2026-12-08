@@ -2,7 +2,7 @@
 layout: project
 title: Fluid Mechanics Dissection
 description: Class project to take apart a chainsaw and analyze a fluid component in it
-technologies: 
+technologies: Bandsaw
 image: /assets/images/ChainsawFMD.jpg
 order: 4
 
@@ -21,6 +21,11 @@ header-includes:
 ---
 ### Project Description
 
-Class project to take apart a chainsaw and analyze a fluid component in it
+This was a Class project to take apart a chainsaw and analyze a fluid component in it. We chose to analyze its carburetor. It was completed by Myself, Calvin Stern, Ben Sedran, Joey D’Arcangelo and Ronan Alo. Our dissection process began when I removed the housing for the chainsaw. Ben removed the guide bar and throttle. Ronan then took apart the engine. Calvin and Joey removed the carburetor, fly wheel, and spark plug from the engine. Myself Joey and Calvin then came back and disassembled the carburetor and Joey and I sawed it in half using a bandsaw so we had access to a cross section of the Venturi. To make the dissection video we all wrote the script together, Calvin, Ben, Joey, and I researched the carburetor in the book “small gas engines” by Alfred C Roth, focusing on the venturi and fuel injection with an emphasis on the high and low speed needle valves, Joey recorded clips for the video, and Ronan edited the videos.
+{: .indent}
+---
+### Videos
+<br>
+<br>
 
 ---
