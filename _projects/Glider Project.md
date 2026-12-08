@@ -121,6 +121,26 @@ After deciding on the changes we needed to make following our test flight I made
 
 
 ### Final Glider
+We assembled our final glider using the same process as our initial design.
+{: .indent}
+<div class="image-row">
+  <figure>
+    <img src="{{ '/assets/images/Final Glider.png' | relative_url }}" alt="3D View of Glider">
+    <figcaption>Final Glider just after construction</figcaption>
+  </figure>
 
+  <figure>
+    <img src="{{ '/assets/images/other final glider.png' | relative_url }}" alt="Moment coefficient vs AOA">
+    <figcaption>Final Glider before flight</figcaption>
+  </figure>
+</div>
+
+<div style="text-align: center;">
+  <video controls preload="metadata" style="width: 70%; max-height: 500px;">
+    <source src="{{ '/assets/Videos/GliderFinalFlight.mp4' | relative_url }}" type="video/mp4">
+  </video>
+</div>
 
 ### Results and Future improvements
+Our final flight did not yield the results we had hoped. We think the principle cause of this was that we changed how we mounted our wing to the fuselage. The day of our test flight was quite windy and while we were carying it to the location of the flight our wing started to rotate relative to the fuselage. We believe this is what caused our glider to drift to the side. To correct this in the future we would redesign the center rib of our wing to slot into the fuselage preventing this rotation.
+{: .indent}
