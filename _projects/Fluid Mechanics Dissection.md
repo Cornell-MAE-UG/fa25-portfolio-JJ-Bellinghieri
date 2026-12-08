@@ -25,6 +25,8 @@ This was a Class project to take apart a chainsaw and analyze a fluid component 
 {: .indent}
 ---
 ### Videos
+
+[Tear Down Video](https://www.youtube.com/watch?si=PYzj8o_amsuGgMx7&v=hdMkPCQ-9YI&feature=youtu.be)
 <br>
 <br>
 [FMD Video](https://www.youtube.com/watch?v=yjg3w1VkN18)
