@@ -120,6 +120,11 @@ The FEM calculation predicts higher displacement than the hand calculations as w
 
 My material is easily machinable and is both corrosive resistant and recyclable which were all requirements for any chosen material. It also has a very high fracture toughness which was the primary mode of failure in the previous design. The material is also cheap enough that a manufacturer would be able to produce the wrench and profit.
 
+### Hand Calculation Results
+![Final Hand Calc Results]({{ "/assets/images/Torque Final Hand Calc.png" | relative_url }}){: .inline-image-c style="width: 300px"}
+<br>
+
+Results are from the same code as the initial Hand calculations with new dimensions and material properties.
 ### FEM Loads and Boundary Conditions
 
 ![Ansys Boundary Conditions]({{ "/assets/images/Torque Final Bcs.png" | relative_url }}){: .inline-image-c style="width: 600px"}
